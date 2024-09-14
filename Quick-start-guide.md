@@ -41,7 +41,7 @@ mkdir coral && cd coral
 Initialize repo manifest:
 
 ```bash
-repo init -u https://github.com/Freescale/fsl-community-bsp-platform -b master
+repo init -u https://github.com/Freescale/fsl-community-bsp-platform -b scarthgap
 ```
 
 Fetch layers in manifest:
@@ -53,7 +53,7 @@ repo sync
 Clone `meta-clang`:
 
 ```bash
-git clone https://github.com/kraj/meta-clang.git sources/meta-clang -b master
+git clone https://github.com/kraj/meta-clang.git sources/meta-clang -b scarthgap
 ```
 
 Clone `meta-coral`:
