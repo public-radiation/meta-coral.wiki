@@ -59,7 +59,7 @@ git clone https://github.com/kraj/meta-clang.git sources/meta-clang -b scarthgap
 Clone `meta-coral`:
 
 ```bash
-git clone https://github.com/mirzak/meta-coral.git sources/meta-coral -b master
+git clone https://github.com/public-radiation/meta-coral.git sources/meta-coral -b master
 ```
 
 Setup the environment:
