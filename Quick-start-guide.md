@@ -80,6 +80,12 @@ Add the `meta-coral-bsp` layer to bblayers.conf:
 echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral"' >> conf/bblayers.conf
 ```
 
+Workaround fix for issue with u-boot (i am just getting back in yocto, need more time to find beter solution)
+
+```bash
+git apply --directory sources/meta-freescale sources/meta-coral/patches/0001_workaround_imx-uboot-compile-issue.patch
+```
+
 ### Build and test base setup
 
 Add `python3-edgetpu-examples` to your build:
